@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Escanea todos tus archivos .rs de Rust para activar los estilos */
+@source "../../src/**/*.rs";
