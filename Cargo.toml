@@ -8,3 +8,5 @@ sqlx = { version = "0.7.4", features = ["runtime-tokio", "postgres"] }
 tokio = { version = "1.52.3", features = ["full"] }
 axum = "0.7"
 maud = { version = "0.26", features = ["axum"] }
+# En tu Cargo.toml
+tower-http = { version = "0.7.0", features = ["fs"] }
